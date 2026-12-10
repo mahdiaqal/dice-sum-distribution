@@ -1,0 +1,123 @@
+{
+  "network": "StudioNet",
+  "source_commit": "a9f81e68089b4a986dcfca425770219e57e98770",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0x771ba5F5ab23Fbe83d57473b36C72B147A4D70DA",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [
+        "mahdiaqal/dice-sum-distribution/a9f81e68089b4a986dcfca425770219e57e98770/fixtures/rulebook.json",
+        "85230ffdc28544368e4acf3a39fa1706dc54bdf9f03d0bf18004851c60a59c9d"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xe037fe926addb92c20908aff386b93982f34a4c39fd09e42a60cb4dedb5c6cf6",
+      "receipt": {
+        "hash": "0xe037fe926addb92c20908aff386b93982f34a4c39fd09e42a60cb4dedb5c6cf6",
+        "address": "0xe2b772c8435aC6354e70bE0Ea5245b81F7982C74",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 4,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "compile",
+      "signer": "0x771ba5F5ab23Fbe83d57473b36C72B147A4D70DA",
+      "nonce": "0x1",
+      "functionName": "compile",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x0e645c8e1c411c68d86eb9aab084eac743fa2b0c498c37b8cb48db9f7a151356",
+      "receipt": {
+        "hash": "0x0e645c8e1c411c68d86eb9aab084eac743fa2b0c498c37b8cb48db9f7a151356",
+        "address": "0xe2b772c8435aC6354e70bE0Ea5245b81F7982C74",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0x771ba5F5ab23Fbe83d57473b36C72B147A4D70DA",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0xe2b772c8435aC6354e70bE0Ea5245b81F7982C74",
+  "source": {
+    "address": "0xe2b772c8435aC6354e70bE0Ea5245b81F7982C74",
+    "source_match": true,
+    "sha256": "8ebd341c82b6e0ab5e6884866d358d8449bc4965c2d905caa984772e67181f40"
+  },
+  "audit": {
+    "rulebook": {
+      "faces": {
+        "AMBER": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "IVORY": [
+          1,
+          1,
+          1,
+          3,
+          3,
+          3
+        ]
+      },
+      "sha256": "85230ffdc28544368e4acf3a39fa1706dc54bdf9f03d0bf18004851c60a59c9d",
+      "source": "{\n  \"dice\": [\"AMBER\", \"IVORY\"],\n  \"rules\": \"Roll AMBER and IVORY independently and add their points. Each die has six equally likely faces. AMBER scores zero on two faces and two points on four faces. IVORY scores one point on three faces and three points on the remaining three faces.\"\n}\n",
+      "status": "READY",
+      "url": "https://raw.githubusercontent.com/mahdiaqal/dice-sum-distribution/a9f81e68089b4a986dcfca425770219e57e98770/fixtures/rulebook.json"
+    },
+    "queries": {
+      "1,1,0,24": {
+        "condition_outcomes": 36,
+        "matching_outcomes": 6,
+        "probability": [
+          1,
+          6
+        ],
+        "status": "READY"
+      },
+      "3,3,0,24": {
+        "condition_outcomes": 36,
+        "matching_outcomes": 18,
+        "probability": [
+          1,
+          2
+        ],
+        "status": "READY"
+      },
+      "5,5,3,5": {
+        "condition_outcomes": 30,
+        "matching_outcomes": 12,
+        "probability": [
+          2,
+          5
+        ],
+        "status": "READY"
+      },
+      "0,24,2,2": {
+        "condition_outcomes": 0,
+        "status": "IMPOSSIBLE_CONDITION"
+      }
+    }
+  },
+  "verified": true
+}

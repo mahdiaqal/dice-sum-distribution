@@ -9,3 +9,5 @@ The contract convolves the agreed face distributions and stores cumulative integ
 The fixture is a fictional tabletop scoring system. Results give theoretical odds under its published rules.
 
 Run `pip install -r requirements-dev.txt`, `genvm-lint check contracts/DiceSumDistribution.py`, and `python -m pytest tests -q`.
+
+[StudioNet verification](LIVE_PROOFS.md) · [Submission text](SUBMISSION.md)
