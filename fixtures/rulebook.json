@@ -1,0 +1,4 @@
+{
+  "dice": ["AMBER", "IVORY"],
+  "rules": "Roll AMBER and IVORY independently and add their points. Each die has six equally likely faces. AMBER scores zero on two faces and two points on four faces. IVORY scores one point on three faces and three points on the remaining three faces."
+}
